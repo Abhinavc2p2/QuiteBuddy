@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.* 
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Production build
+dist/
+build/
+
+# Cache folders
+.cache/
+.next/
+.nuxt/
+tmp/
+temp/
+
+# Coverage files
+coverage/
+
+# Local database and uploads (optional)
+uploads/
+*.sqlite
+*.db
+
+# Dependencies folder if using functions (for Netlify etc.)
+functions/node_modules/
